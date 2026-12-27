@@ -46,3 +46,7 @@ Or let the `product-architect` skill pick the stack for a whole product and scaf
 | `pnpm knip`   | Unused files, exports, dependencies         |
 
 Docs: [AGENTS.md](AGENTS.md) · [memory](docs/agents/memory.md) · [architecture](docs/architecture.md) · [decisions](docs/decisions.md) · [performance](docs/performance.md) · [deploy](docs/deploy.md) · [recipes](docs/recipes/README.md)
+
+## License
+
+[MIT](LICENSE)
